@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KnowVault - Document Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>KnowVault</h2>
+                <p>Intelligent Document Assistant</p>
+            </div>
+
+            <div class="upload-section">
+                <h3>Upload Documents</h3>
+
+                <label for="file-input" class="file-label">
+                    Select PDF files
+                </label>
+
+                <input
+                    type="file"
+                    id="file-input"
+                    accept=".pdf,application/pdf"
+                    multiple
+                >
+
+                <button id="upload-btn" disabled>
+                    Upload Documents
+                </button>
+
+                <p id="upload-status" class="status-message"></p>
+            </div>
+
+            <div class="documents-section">
+                <h3>Uploaded Documents</h3>
+                <div id="document-list">
+                    <p class="empty-text">No documents uploaded yet.</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="main-content">
+
+            <header class="chat-header">
+                <div>
+                    <h2>Document Chat</h2>
+                    <p>Ask questions about your uploaded PDFs.</p>
+                </div>
+
+                <!-- Backend Connection Status -->
+                <div class="backend-status">
+                    <span
+                        id="backend-indicator"
+                        class="status-dot checking"
+                    ></span>
+
+                    <span id="backend-status-text">
+                        Checking backend...
+                    </span>
+                </div>
+            </header>
+
+            <!-- Chat Messages -->
+            <section id="chat-messages" class="chat-messages">
+                <div class="welcome-message">
+                    <h3>Welcome to KnowVault!</h3>
+                    <p>
+                        Upload your PDF documents and ask questions.
+                        I'll find relevant information and provide
+                        answers with source references.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Chat Input -->
+            <form id="chat-form" class="chat-form">
+                <input
+                    type="text"
+                    id="query-input"
+                    placeholder="Ask something about your documents..."
+                    maxlength="2000"
+                    required
+                    autocomplete="off"
+                >
+
+                <button type="submit" id="send-btn" disabled>
+                    Send
+                </button>
+            </form>
+
+            <p class="footer-text">
+                KnowVault AI · Powered by RAG
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

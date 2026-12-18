@@ -1,0 +1,22 @@
+# Backend
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-multipart==0.0.20
+
+# PDF Processing
+PyMuPDF==1.25.5
+
+# Embeddings and Vector Search
+sentence-transformers==4.1.0
+faiss-cpu==1.10.0
+numpy==1.26.4
+
+# Environment Configuration
+python-dotenv==1.1.0
+
+# LLM Integration
+groq==0.26.0
+
+# Testing
+pytest==8.3.5
+httpx==0.28.1
